@@ -3,7 +3,12 @@ This wiki page contains debug outputs and PCAP files used for measurements inclu
 
 ## HSRP
 ### Part 1
-### Part 
+* [Router R1 debug output](https://github.com/kvetak/ANSA/blob/gh-pages/reproduction/SimulTech2017/HSRP/1/R1.log)
+* [Router R2 debug output](https://github.com/kvetak/ANSA/blob/gh-pages/reproduction/SimulTech2017/HSRP/1/R2.log)
+* [Router R3 debug output](https://github.com/kvetak/ANSA/blob/gh-pages/reproduction/SimulTech2017/HSRP/1/R3.log)
+* [Router R2 interface packet capture](https://github.com/kvetak/ANSA/blob/gh-pages/reproduction/SimulTech2017/HSRP/1/R2.pcapng)
+* [Router R3 interface packet capture](https://github.com/kvetak/ANSA/blob/gh-pages/reproduction/SimulTech2017/HSRP/1/R3.pcapng)
+### Part 2
 ### Part 3
 
 ## GLBP
